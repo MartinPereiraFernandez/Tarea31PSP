@@ -4,11 +4,11 @@
 
 ## Capturas: 
 
-- 200 (Funciona - Éxito)  
+- 200 (Funciona - Éxito):  
 
- 
+![img_7.png](img_7.png)
 
-- 404 (No existe)    
+- 404 (No existe):    
 
 ![img_4.png](img_4.png)  
 
